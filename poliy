@@ -1,0 +1,16 @@
+public class Car {
+    String model;
+    int year;
+
+    // Parameterized constructor
+    public Car(String modelName, int modelYear) {
+        model = modelName;
+        year = modelYear;
+    }
+
+    public static void main(String[] args) {
+        // Constructor is called here
+        Car myCar = new Car("Mustang", 1969);
+        System.out.println(myCar.model + " " + myCar.year);
+    }
+}
